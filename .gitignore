@@ -1,0 +1,14 @@
+# Worktrees are local only
+worktrees/
+
+# Local template repo clone (if using the worktree sync pattern)
+.template-repo/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
